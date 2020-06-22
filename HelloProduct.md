@@ -1,5 +1,3 @@
-# HelloProduct 
- 
 ### 1. Retrieve/Get(GET) <br>
  - #### Get full list of products <br>
    http://localhost:9090/api/v1/products
@@ -17,18 +15,18 @@
 ![reviewCategory1](https://user-images.githubusercontent.com/43260893/85281669-612b3500-b4c5-11ea-8dba-c1bdc665e180.PNG)
 ![reviewCategory2](https://user-images.githubusercontent.com/43260893/85281676-638d8f00-b4c5-11ea-8057-88cbc4b8bab3.PNG)
 
-#### &nbsp; - postman을 이용하여 url을 실행할 때 url에 한글이 들어가는 경우 깨지기 때문에 pm.environment.set("category", encodeURI("먹거리"))을 이용하여 Request를 수행하였다.
+#### &nbsp; - postman을 이용하여 Request를 요청할 때 url에 한글이 들어가는 경우 한글이 깨져서 제대로 조회가 이루어지지 않았다. 그래서 Pre-requestScript에 pm.environment.set("category", encodeURI("먹거리"))을 추가하여 Request를 수행하였다.
 <br>
 
 ### 2. Create/Add(POST):create new product
  - http://localhost:9090/api/v1/products
 ![create](https://user-images.githubusercontent.com/43260893/85282802-55d90900-b4c7-11ea-8a2c-24cb27f12f05.PNG)
-<br> <착즙기 추가후 product 조회>
+<br> <착즙기 product 추가 후 product 조회>
 ![createReview](https://user-images.githubusercontent.com/43260893/85282810-57a2cc80-b4c7-11ea-9683-762f8a16d3f6.png)
 #### &nbsp; - id 11번으로 착즙기 관련 정보들이 추가된 것을 확인할 수 있다.
 <br>
 
-3. Update(PUT) : modify values of product with id=N
+### 3. Update(PUT) : modify values of product with id=N
  - http://localhost:9090/api/v1/products/{id}
 <br> <id값이 8번인 휴대폰 정보 수정>
 ![update](https://user-images.githubusercontent.com/43260893/85283542-853c4580-b4c8-11ea-958f-27ff0dbf8f23.PNG)
@@ -36,9 +34,9 @@
 ![updateReview](https://user-images.githubusercontent.com/43260893/85283551-866d7280-b4c8-11ea-87bb-43b260a4e4c0.png)
 <br>
 
-4. Delte(DELETE) : delete product with id=N
+### 4. Delte(DELETE) : delete product with id=N
 - http://localhost:9090/api/v1/products/{id}
-<id값이 5인 전자레인지 정보를 삭제>
-
-
-
+<br> <id값이 5인 전자레인지 정보를 삭제>
+![delete](https://user-images.githubusercontent.com/43260893/85284257-d3057d80-b4c9-11ea-9735-658c52b6a88d.PNG)
+![deleteReview](https://user-images.githubusercontent.com/43260893/85284268-d567d780-b4c9-11ea-9b89-b2ff64b59a02.png)
+#### &nbsp; - id 값이 5인 product 정보가 삭제된 것을 확인할 수 있다.
