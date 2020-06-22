@@ -3,6 +3,7 @@
 1. Retrieve/Get(GET) <br>
  - Get full list of products <br>
    http://localhost:9090/api/v1/products
+![full](C:\homework_image\fullList.png)
 
  - Get details of products with id=N <br>
    http://localhost:9090/api/v1/products/{id}
