@@ -40,3 +40,10 @@
 ![delete](https://user-images.githubusercontent.com/43260893/85284257-d3057d80-b4c9-11ea-9735-658c52b6a88d.PNG)
 ![deleteReview](https://user-images.githubusercontent.com/43260893/85284268-d567d780-b4c9-11ea-9b89-b2ff64b59a02.png)
 #### &nbsp; - id 값이 5인 product 정보가 삭제된 것을 확인할 수 있다.
+
+### 5. Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보를 캡쳐해서 보여라.
+![actuator1](https://user-images.githubusercontent.com/43260893/85846062-36e8b880-b7e0-11ea-9963-e971fe8db47e.PNG)
+![actuator2](https://user-images.githubusercontent.com/43260893/85846093-45cf6b00-b7e0-11ea-972b-009129952d67.PNG)
+![actuator3](https://user-images.githubusercontent.com/43260893/85846101-4a941f00-b7e0-11ea-8bdf-da2d1fca7d0d.PNG)
+![actuator4](https://user-images.githubusercontent.com/43260893/85846107-4e27a600-b7e0-11ea-8726-7511e47c5941.PNG)
+
